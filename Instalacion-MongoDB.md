@@ -11,3 +11,7 @@
 ![image](https://github.com/user-attachments/assets/8e761709-37f2-4218-a86d-bb9d101c5edb)
 ## 5. Finalmente abrimos la GUI 
 ![image](https://github.com/user-attachments/assets/59c2c43b-d03d-4ba2-848b-4486d22456af)
+# BIBLIOGRAFIA 
+### Server: https://www.mongodb.com/try/download/community
+### GUI: https://www.mongodb.com/try/download/compass
+
